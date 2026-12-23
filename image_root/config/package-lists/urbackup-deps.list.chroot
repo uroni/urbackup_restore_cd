@@ -16,3 +16,4 @@ file
 xserver-xorg-legacy
 zstd
 btrfs-progs
+mdadm
